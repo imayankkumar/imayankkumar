@@ -9,9 +9,9 @@ I explain how Android and Kotlin work under the hood: one concept at a time, tes
 - 🤖 Interested in AI-assisted engineering: using agents on large, tedious Android work like SDK upgrades.
 
 📝 **Recent posts**
+- [What Is a Value Class in Kotlin, and When Does It Create an Object?](https://imayankkumar.com/blog/kotlin-value-class/)
 - [When Should You Use an Enum Class in Kotlin?](https://imayankkumar.com/blog/kotlin-enum-class/)
 - [Inner vs Nested Class in Kotlin: What Is the Difference?](https://imayankkumar.com/blog/kotlin-inner-vs-nested-class/)
-- [When Should You Use a Sealed Class in Kotlin?](https://imayankkumar.com/blog/kotlin-sealed-class/)
 
 ⭐ Featured in Android Weekly 4 times, latest [issue 753](https://androidweekly.net/issues/issue-753)
 
