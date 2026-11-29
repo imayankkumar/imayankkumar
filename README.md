@@ -9,9 +9,9 @@ I explain how Android and Kotlin work under the hood: one concept at a time, tes
 - 🤖 Interested in AI-assisted engineering: using agents on large, tedious Android work like SDK upgrades.
 
 📝 **Recent posts**
+- [What Is the Difference Between a Backing Field and a Backing Property in Kotlin?](https://imayankkumar.com/blog/kotlin-backing-field-vs-backing-property/)
 - [What Is the Difference Between val and var in Kotlin, and Is val Immutable?](https://imayankkumar.com/blog/kotlin-val-vs-var/)
 - [What Is a Companion Object in Kotlin, and How Is It Different from static?](https://imayankkumar.com/blog/kotlin-companion-object/)
-- [What Is an Object in Kotlin, and How Is It Different from a Class?](https://imayankkumar.com/blog/kotlin-object/)
 
 ⭐ Featured in Android Weekly 4 times, latest [issue 753](https://androidweekly.net/issues/issue-753)
 
