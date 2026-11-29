@@ -13,7 +13,7 @@ I explain how Android and Kotlin work under the hood: one concept at a time, tes
 - [What Is the Difference Between val and var in Kotlin, and Is val Immutable?](https://imayankkumar.com/blog/kotlin-val-vs-var/)
 - [What Is a Companion Object in Kotlin, and How Is It Different from static?](https://imayankkumar.com/blog/kotlin-companion-object/)
 
-⭐ Featured in Android Weekly 4 times, latest [issue 753](https://androidweekly.net/issues/issue-753)
+⭐ Featured in Android Weekly 5 times, latest [issue 755](https://androidweekly.net/issues/issue-755)
 
 **Kotlin · Java · Android SDK · Jetpack · Coroutines & Flow · Clean Architecture · Rendering performance**
 
