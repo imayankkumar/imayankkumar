@@ -9,11 +9,11 @@ I explain how Android and Kotlin work under the hood: one concept at a time, tes
 - 🤖 Interested in AI-assisted engineering: using agents on large, tedious Android work like SDK upgrades.
 
 📝 **Recent posts**
+- [When Should You Use inline Functions in Kotlin?](https://imayankkumar.com/blog/kotlin-inline-functions/)
 - [What Is a Higher-Order Function in Kotlin?](https://imayankkumar.com/blog/kotlin-higher-order-functions/)
 - [When Does the init Block Run in Kotlin?](https://imayankkumar.com/blog/kotlin-init-block/)
-- [What Is the Difference Between public, private, protected and internal in Kotlin?](https://imayankkumar.com/blog/kotlin-visibility-modifiers/)
 
-⭐ Featured in Android Weekly 5 times, latest [issue 755](https://androidweekly.net/issues/issue-755)
+⭐ Featured in Android Weekly 6 times, latest [issue 756](https://androidweekly.net/issues/issue-756)
 
 **Kotlin · Java · Android SDK · Jetpack · Coroutines & Flow · Clean Architecture · Rendering performance**
 
