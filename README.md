@@ -9,9 +9,9 @@ I explain how Android and Kotlin work under the hood: one concept at a time, tes
 - 🤖 Interested in AI-assisted engineering: using agents on large, tedious Android work like SDK upgrades.
 
 📝 **Recent posts**
+- [Will AI Replace Android Developers?](https://imayankkumar.com/blog/will-ai-replace-android-developers/)
 - [When Should You Use inline Functions in Kotlin?](https://imayankkumar.com/blog/kotlin-inline-functions/)
 - [What Is a Higher-Order Function in Kotlin?](https://imayankkumar.com/blog/kotlin-higher-order-functions/)
-- [When Does the init Block Run in Kotlin?](https://imayankkumar.com/blog/kotlin-init-block/)
 
 ⭐ Featured in Android Weekly 7 times, latest [issue 756](https://androidweekly.net/issues/issue-756)
 
